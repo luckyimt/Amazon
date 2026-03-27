@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Shop</h1>
+
+<div id="shop"></div>
+
+<!-- FLOAT CART -->
+<div class="cartBox">
+  🛒 <span id="cartCount">0</span>
+  <button onclick="openCart()">View Cart</button>
+</div>
+
+<!-- CART MODAL -->
+<div id="cartModal" class="modal">
+  <div class="modal-content">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: $<span id="total"></span></h3>
+    <button onclick="checkout()">Checkout</button>
+  </div>
+</div>
+
+<script src="shop.js"></script>
+</body>
+</html>

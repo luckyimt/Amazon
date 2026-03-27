@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="dashboard">
+
+  <h1>Admin Dashboard</h1>
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <input type="password" id="adminPass" placeholder="Enter Admin Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="adminPanel" style="display:none;">
+
+    <!-- METRICS -->
+    <div class="metrics">
+      <div class="card">
+        <h2 id="totalUsers">0</h2>
+        <p>Total Records</p>
+      </div>
+
+      <div class="card">
+        <h2 id="todayUsers">0</h2>
+        <p>Today Entries</p>
+      </div>
+    </div>
+
+    <!-- SEARCH -->
+    <input type="text" id="searchAdmin" placeholder="Search user...">
+
+    <!-- TABLE -->
+    <div id="table"></div>
+
+    <!-- CHART -->
+    <canvas id="analyticsChart"></canvas>
+
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
